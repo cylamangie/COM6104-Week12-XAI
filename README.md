@@ -66,14 +66,4 @@ It reinforced the importance of interpretability in AI, especially when models a
 Parts of this code were adapted from COM6104 lab materials and SHAP documentation.
 This repository is licensed under the MIT License, which permits reuse and modification with proper attribution.
 
----
 
-## 📄 Suggested `requirements.txt`
-
-```txt
-pandas
-numpy
-scikit-learn
-matplotlib
-shap
-```
