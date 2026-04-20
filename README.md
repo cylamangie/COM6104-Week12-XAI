@@ -45,7 +45,9 @@ pip install -r requirements.txt
 ```
 Run the notebook:
 ```bash
-jupyter notebook COM6104-Week12-XAI.ipynb
+jupyter notebook shap_demo.ipynb
+jupyter notebook shap_llm.ipynb
+jupyter notebook finance.ipynb
 ```
 
 ---
